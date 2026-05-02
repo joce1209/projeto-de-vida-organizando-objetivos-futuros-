@@ -1,22 +1,36 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meus objetivos do ano</title>
+    <title>Meus Objetivos</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <section class="conteudo-principal">
-        <h2 class="titulo-principal">Meus Objetivos do ano<span>_</span></h2>
-        <div class="botoes">
-            <button class="botao">Cursos na Alura</button>
-            <button class="botao">Criar projetos em Javascript</button>
-            <button class="botao">Criar um portfolio</button>
-            <button class="botao">Atualizar meu currículo</button>
-        </div>
-    </section>
+
+<div class="container">
+    <h2>Meus objetivos do ano</h2>
+
+    <div class="tabs">
+        <button onclick="trocarAba('curso')">Cursos</button>
+        <button onclick="trocarAba('projeto')">Projetos</button>
+    </div>
+
+    <div id="curso" class="conteudo ativo">
+        <h3>Estudar 4 cursos</h3>
+    </div>
+
+    <div id="projeto" class="conteudo">
+        <h3>Criar 5 projetos</h3>
+    </div>
+
+    <div class="contador">
+        <div><span id="dias">0</span><p>dias</p></div>
+        <div><span id="horas">0</span><p>horas</p></div>
+        <div><span id="min">0</span><p>min</p></div>
+        <div><span id="seg">0</span><p>seg</p></div>
+    </div>
+</div>
+
+<script src="main.js"></script>
 </body>
 </html>
